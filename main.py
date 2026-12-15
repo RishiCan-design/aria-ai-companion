@@ -32,7 +32,7 @@ def show_result(result):
 
 
 def ask_id(message):
-    # Keeps asking until the user types a whole number
+    
     while True:
         try:
             return int(input(message))
