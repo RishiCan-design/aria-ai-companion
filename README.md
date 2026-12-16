@@ -35,13 +35,21 @@ pip install google-genai psycopg2-binary
 Then create a file called `config.py` next to the other files. It isn't in this repo because it holds my keys and password, so you'll need to make your own:
 
 ```python
+
+import psycopg2
+
 gemini_api_key = "your key here"
 
-db_host = "localhost"
-db_name = "robo_db"
-db_user = "postgres"
-db_password = "your database password"
-db_port = "5432"
+def connect_to_db():
+    con = psycopg2.connect(
+        host="localhost",
+        user="postgres",
+        database="robo_db",
+        password="your database password",
+        port="5432"
+    )
+    return con
+
 ```
 
 Run ARIA with:
