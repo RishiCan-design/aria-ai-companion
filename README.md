@@ -14,6 +14,16 @@ It's still a work in progress, so a few things are rough.
 
 There's also `main.py`, my first version. It's a plain menu for managing tasks without any AI.
 
+## Screenshots
+
+### Terminal Chat & Persona
+![ARIA Terminal Chat](screenshots/terminal-chat.png)
+
+### PostgreSQL Database Logs (`session` & `messages` tables)
+![PostgreSQL Session Table](screenshots/session-table.png)
+![PostgreSQL Messages Table](screenshots/messages-table.png)
+
+
 ## How the database works
 
 There are three tables, and the code creates them the first time it runs:

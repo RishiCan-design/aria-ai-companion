@@ -58,7 +58,7 @@ def change_model(gemini_models,config=None):
 
 gemini = change_model(gemini_models,config=None)
 
-print("Hey how are you What can i help you ")
+print("Hey how are you, how can i help you ")
 
 
 def build_context(req):
