@@ -21,7 +21,7 @@ There's also `main.py`, my first version. It's a plain menu for managing tasks w
 
 ### PostgreSQL Database Logs (`session` & `messages` tables)
 ![PostgreSQL Session Table](assets/session-table.png)
-![PostgreSQL Messages Table](assets/messages-table.png)
+![PostgreSQL Messages Table](assets/message-table.png)
 
 
 ## How the database works
