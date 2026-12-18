@@ -17,11 +17,11 @@ There's also `main.py`, my first version. It's a plain menu for managing tasks w
 ## Screenshots
 
 ### Terminal Chat & Persona
-![ARIA Terminal Chat](screenshots/terminal-chat.png)
+![ARIA Terminal Chat](assets/terminal-chat.png)
 
 ### PostgreSQL Database Logs (`session` & `messages` tables)
-![PostgreSQL Session Table](screenshots/session-table.png)
-![PostgreSQL Messages Table](screenshots/messages-table.png)
+![PostgreSQL Session Table](assets/session-table.png)
+![PostgreSQL Messages Table](assets/messages-table.png)
 
 
 ## How the database works
